@@ -6,7 +6,7 @@
 /*   By: stkoh <stkoh@student.42singapore.sg>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/30 16:24:35 by stkoh             #+#    #+#             */
-/*   Updated: 2026/10/20 03:45:20 by stkoh            ###   ########.fr       */
+/*   Updated: 2026/10/04 18:31:09 by stkoh            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,6 @@
 # include <unistd.h>
 # include <stdlib.h>
 # include <stdint.h>
-
-/* Additional headers */
-# include "get_next_line/get_next_line.h"
 
 typedef struct s_list
 {

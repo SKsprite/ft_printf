@@ -2,9 +2,7 @@ NAME = libft.a
 CC = cc
 CFLAGS = -Wall -Werror -Wextra
 AR = ar rcs
-GNL_DIR = get_next_line
-HEADER = libft.h\
-		 $(GNL_DIR)/get_next_line.h
+HEADER = libft.h
 
 SRC = ft_isalpha.c\
 	  ft_isdigit.c\
@@ -48,9 +46,7 @@ SRC = ft_isalpha.c\
 	  ft_lstdelone.c\
 	  ft_lstclear.c\
 	  ft_lstiter.c\
-	  ft_lstmap.c\
-	  $(GNL_DIR)/get_next_line.c\
-	  $(GNL_DIR)/get_next_line_utils.c
+	  ft_lstmap.c
 OBJ = $(SRC:.c=.o)
 
 RMF = rm -f
