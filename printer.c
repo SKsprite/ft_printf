@@ -44,7 +44,8 @@ int	print_field(const t_field *f)
 	emit(&count, f->sign, ft_strlen(f->sign));
 	emit(&count, f->prefix, ft_strlen(f->prefix));
 	if (f->align == ALIGN_ZEROS)
-		emit_repeat(&count, '0', f->zeros);
+		emit_repeat(&count, '0', pad);
+	emit_repeat(&count, '0', f->zeros);
 	emit(&count, f->body, f->len);
 	if (f->align == ALIGN_LEFT)
 		emit_repeat(&count, ' ', pad);
